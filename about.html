@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我们 - 影子</title>
+  <meta name="description" content="关于影子网络加速器：品牌介绍、服务理念、全球节点覆盖与 7x24 客服支持体系。">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg-dark: #08090d;
+      --bg-card: #12141c;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --primary: #6366f1;
+      --accent-cyan: #06b6d4;
+      --border-color: rgba(255, 255, 255, 0.08);
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-stack);
+      line-height: 1.8;
+      padding: 0;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding: 20px 0;
+      margin-bottom: 40px;
+    }
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .back-home {
+      font-size: 14px;
+      color: var(--accent-cyan);
+      font-weight: 500;
+    }
+    .back-home:hover { text-decoration: underline; }
+    h1 {
+      font-size: 38px;
+      font-weight: 850;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #fff 40%, var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .lead {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+    .content-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 36px;
+      margin-bottom: 30px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 750;
+      color: #fff;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+    p {
+      color: #cbd5e1;
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+    .node-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .node-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      padding: 16px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .node-box strong {
+      display: block;
+      color: #fff;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .node-box span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .cta-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      margin-top: 10px;
+    }
+    .cta-btn:hover { background: #4f46e5; }
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-color);
+      padding-top: 24px;
+    }
+    @media (max-width: 768px) {
+      .node-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 28px; }
+      .content-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav-wrap">
+        <a href="index.html" class="logo">影子</a>
+        <a href="index.html" class="back-home">← 返回官网首页</a>
+      </div>
+    </header>
+
+    <h1>关于我们</h1>
+    <p class="lead">专为追求极致网络品质与数据隐私的技术极客打造的专属通道。</p>
+
+    <div class="content-card">
+      <h2>品牌介绍</h2>
+      <p>“影子”诞生于对高品质互联网络的极致追求。在如今 AI 生产力大爆发与流媒体全球化的时代，传统公网代理常面临线路拥塞、IP 被污染风控、晚高峰掉线断流等痛点。</p>
+      <p>影子依托高等级数据中心与海底金融级内网光纤，为全球开发者、科研工作者、跨境企业团队和影音爱好者提供不妥协的纯净加速服务。</p>
+    </div>
+
+    <div class="content-card">
+      <h2>服务理念</h2>
+      <p><strong>1. 速度至上：</strong>拒绝公网争抢，全线路采用顶级 IPLC/IEPL 专线，无论何时何地，保障晚高峰与非高峰时段的体验一致无感。</p>
+      <p><strong>2. 纯净无痕：</strong>严守 0 用户上网日志政策，搭配精选原生机房与住宅独享 IP 池，彻底杜绝人机验证干扰与封号风险。</p>
+      <p><strong>3. 极简智能：</strong>让高深的网络协议隐藏在后台，为用户提供一键订阅、智能分流与全自动容灾的高可靠体验。</p>
+    </div>
+
+    <div class="content-card">
+      <h2>节点覆盖</h2>
+      <p>影子在全球部署了 100+ 高性能核心网络接入点，骨干网络直连各大海外主流互联网交换中心：</p>
+      <div class="node-grid">
+        <div class="node-box">
+          <strong>中国香港</strong>
+          <span>金融专线 &lt; 15毫秒</span>
+        </div>
+        <div class="node-box">
+          <strong>日本东京/大阪</strong>
+          <span>原生家宽 8K 支持</span>
+        </div>
+        <div class="node-box">
+          <strong>新加坡</strong>
+          <span>亚太超低延迟通道</span>
+        </div>
+        <div class="node-box">
+          <strong>美国洛杉矶/硅谷</strong>
+          <span>AI 原生住宅出口</span>
+        </div>
+        <div class="node-box">
+          <strong>英国伦敦</strong>
+          <span>欧洲学术与媒体节点</span>
+        </div>
+        <div class="node-box">
+          <strong>德国法兰克福</strong>
+          <span>欧洲核心枢纽中心</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-card">
+      <h2>客服与技术支持</h2>
+      <p>我们提供全天候 7×24 小时技术支持保障。不管是新手配置答疑、多端客户端调试，还是大客户定制化节点需求，我们的技术团队均承诺在 15 分钟内快速响应与跟进处理。</p>
+      <a href="https://ongkahheng0.flashleapaff.com/#?code=Wx6Ins9f" target="_blank" rel="nofollow" class="cta-btn">立即注册开通服务 →</a>
+    </div>
+
+    <footer>
+      © 2026 影子. 保留所有权利.
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 - 影子</title>
+  <meta name="description" content="影子网络加速器隐私政策：严格坚守 100% 零日志原则，不保留任何用户使用日志与上网活动记录。">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg-dark: #08090d;
+      --bg-card: #12141c;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --primary: #6366f1;
+      --accent-cyan: #06b6d4;
+      --accent-emerald: #10b981;
+      --border-color: rgba(255, 255, 255, 0.08);
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-stack);
+      line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding: 20px 0;
+      margin-bottom: 40px;
+    }
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .back-home {
+      font-size: 14px;
+      color: var(--accent-cyan);
+      font-weight: 500;
+    }
+    .back-home:hover { text-decoration: underline; }
+    h1 {
+      font-size: 38px;
+      font-weight: 850;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #fff 40%, var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .update-time {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+    }
+    .content-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 36px;
+      margin-bottom: 30px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 750;
+      color: #fff;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+    p {
+      color: #cbd5e1;
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+    ul {
+      margin-left: 20px;
+      margin-bottom: 18px;
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .badge-highlight {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 20px;
+      border-radius: 12px;
+      margin-top: 16px;
+      color: #6ee7b7;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-color);
+      padding-top: 24px;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 28px; }
+      .content-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav-wrap">
+        <a href="index.html" class="logo">影子</a>
+        <a href="index.html" class="back-home">← 返回官网首页</a>
+      </div>
+    </header>
+
+    <h1>隐私政策</h1>
+    <p class="update-time">生效日期：2026年1月1日 | 最近更新：2026年10月</p>
+
+    <div class="content-card">
+      <h2>1. 严苛的“绝对零日志”承诺</h2>
+      <p>在影子，我们坚信网络隐私是每一位数字公民的基本权利。我们向所有用户作出最高等级的隐私保护承诺：</p>
+      <div class="badge-highlight">
+        🛡️ <strong>我们郑重承诺：绝不收集、绝不记录、绝不存储、绝不监控用户的任何上网使用日志。</strong>
+      </div>
+      <br>
+      <p>具体而言，我们的服务器架构在技术层面杜绝记录以下任何数据：</p>
+      <ul>
+        <li><strong>不记录浏览活动：</strong>绝不记录您访问的任何目标网站、IP 地址、域名或使用的应用程序；</li>
+        <li><strong>不记录数据内容：</strong>绝不拦截、解析或查看您所传输的任何数据包有效负载（Payload）；</li>
+        <li><strong>不记录 DNS 查询：</strong>所有 DNS 请求均通过我们专属的受保护递归 DNS 在节点内存中即时解析，无盘化处理；</li>
+        <li><strong>不记录连接历史：</strong>绝不保存用户的原始客户端 IP 地址、连接时间戳及会话持续时间。</li>
+      </ul>
+    </div>
+
+    <div class="content-card">
+      <h2>2. 数据最小化与账户信息</h2>
+      <p>为了保障账号正常登入与套餐计费，我们仅在最小化必要限度内保留以下非敏感技术信息：</p>
+      <ul>
+        <li><strong>账户标识：</strong>注册时提供的邮箱地址（支持 ProtonMail 等匿名加密邮箱）及单向加盐哈希加密密码；</li>
+        <li><strong>计量计数器：</strong>当月已消耗的数据流量总额统计（仅为数字指标，不包含任何流量来源或构成明细）；</li>
+        <li><strong>套餐有效期：</strong>所购服务的到期时间，用于服务权限自动轮转。</li>
+      </ul>
+    </div>
+
+    <div class="content-card">
+      <h2>3. 纯内存（RAM-only）无盘化运行架构</h2>
+      <p>影子所有海外边缘转发节点均采用纯内存操作系统架构部署。操作系统和所有临时路由表仅存在于易失性 RAM 中。一旦节点发生重启或断电，内存数据瞬间清空，物理上彻底杜绝任何历史残留被提取的风险。</p>
+    </div>
+
+    <div class="content-card">
+      <h2>4. 绝不共享与第三方声明</h2>
+      <p>影子是一家独立运营的网络安全技术提供商。我们绝不出售、租赁、交换或披露用户的任何个人账号资料给第三方广告公司、数据经纪商或营销机构。</p>
+    </div>
+
+    <div class="content-card">
+      <h2>5. 用户的数据控制权</h2>
+      <p>您可以随时登录用户控制中心申请永久注销账户。注销指令下达后，系统将在 24 小时内彻底从数据库中抹除所有与您账户相关的凭据、订阅密钥及账单记录，且不可逆转。</p>
+    </div>
+
+    <footer>
+      © 2026 影子. 保留所有权利.
+    </footer>
+  </div>
+</body>
+</html>
